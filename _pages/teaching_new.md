@@ -25,4 +25,21 @@ Instructor: Dr. June Lukuyu.
 
 Guided students through the Grid Simulation Module laboratory section. Introduced key concepts in power generation and conversion, including solar-panel I–V characteristics, DC–AC conversion using pulse-width modulation, and basic power-system simulation in PowerWorld. 
 
-random change 
+---
+
+## PowerWorld Simulator Tutorial Series
+
+<img src="/images/PowerWorld%20Simulator%20tutorials.png" alt="PowerWorld Simulator tutorials" style="width: 100%; max-width: 560px; height: auto;">
+
+I am developing a YouTube tutorial series for students and anyone interested in getting started with PowerWorld Simulator. The series introduces the software through practical, step-by-step examples while building a foundation in power-flow concepts, network modeling, and power-system analysis.
+
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube-nocookie.com/embed/videoseries?list=PLLGSzG8OXAYY"
+  title="PowerWorld Simulator Tutorial Series playlist"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
+[Watch the playlist on YouTube](https://www.youtube.com/playlist?list=PLLGSzG8OXAYY)
