@@ -40,6 +40,3 @@ I am developing a YouTube tutorial series for students and anyone interested in 
   loading="lazy"
   allowfullscreen>
 </iframe>
-
-
-Watch the playlist on [YouTube](https://www.youtube.com/playlist?list=PLLGSzG8OXAYY)
